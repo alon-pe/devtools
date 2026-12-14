@@ -7,7 +7,7 @@
   "display": "standalone",
   "launch_handler": { "client_mode": "navigate-existing" },
   "related_applications": [
-    { "platform": "webapp", "url": "https://alonpeleg.github.io/devtools/manifest.json" }
+    { "platform": "webapp", "url": "https://alon-pe.github.io/devtools/manifest.json" }
   ],
   "protocol_handlers": [
     { "protocol": "web+devtoolkit", "url": "./?dtlink=%s" }

@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://alon-pe.github.io/devtools/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-alon-pe.github.io%2Fdevtools-007acc?style=flat-square"></a>
+  <a href="https://alon-pe.github.io/devtools/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-alon--pe.github.io%2Fdevtools-007acc?style=flat-square"></a>
   <img alt="Runs in your browser" src="https://img.shields.io/badge/runs%20in-your%20browser-3fae5a?style=flat-square">
   <img alt="No build step" src="https://img.shields.io/badge/build%20step-none-e2b93d?style=flat-square">
   <img alt="Installable app" src="https://img.shields.io/badge/installable-PWA-5a4fcf?style=flat-square">
