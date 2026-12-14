@@ -1,7 +1,7 @@
 <h1 align="center">Dev Toolkit</h1>
 
 <p align="center">
-  <a href="https://alonpeleg.github.io/devtools/">
+  <a href="https://alon-pe.github.io/devtools/">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="og-image-light.png">
       <img src="og-image.png" alt="Dev Toolkit: view and compare code, JSON/XML and CSV/XLSX files" width="820">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://alonpeleg.github.io/devtools/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-alonpeleg.github.io%2Fdevtools-007acc?style=flat-square"></a>
+  <a href="https://alon-pe.github.io/devtools/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-alon-pe.github.io%2Fdevtools-007acc?style=flat-square"></a>
   <img alt="Runs in your browser" src="https://img.shields.io/badge/runs%20in-your%20browser-3fae5a?style=flat-square">
   <img alt="No build step" src="https://img.shields.io/badge/build%20step-none-e2b93d?style=flat-square">
   <img alt="Installable app" src="https://img.shields.io/badge/installable-PWA-5a4fcf?style=flat-square">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://alonpeleg.github.io/devtools/"><b>Open the app</b></a> ·
+  <a href="https://alon-pe.github.io/devtools/"><b>Open the app</b></a> ·
   <a href="#features">Features</a> ·
   <a href="#keyboard-shortcuts">Shortcuts</a> ·
   <a href="#command-palette-ctrlk">Command palette</a> ·
@@ -76,7 +76,7 @@ There is **nothing to install and nothing to sign up for**. It is a static websi
 
 ## Try it
 
-**<https://alonpeleg.github.io/devtools/>**
+**<https://alon-pe.github.io/devtools/>**
 
 Open it, press <kbd>Ctrl</kbd>+<kbd>K</kbd>, type `add sample`, and press Enter to drop a sample into whichever tool you are on.
 
@@ -356,7 +356,7 @@ There is no build step, no package manager and no dependencies to install. It is
 **Locally**
 
 ```bash
-git clone https://github.com/AlonPeleg/devtools.git
+git clone https://github.com/alon-pe/devtools.git
 cd devtools
 
 # any static file server works, for example:
@@ -376,7 +376,7 @@ You can also just double-click `index.html`. Almost everything works from a file
 3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
 4. After a minute your copy is live at `https://<your-username>.github.io/devtools/`.
 
-All paths in the project are relative, so it works from a sub-folder as well as from a domain root. The link-preview tags in `index.html` (`og:image`, `canonical` and the JSON-LD block) point at `https://alonpeleg.github.io/devtools/`; change them if you host it elsewhere.
+All paths in the project are relative, so it works from a sub-folder as well as from a domain root. The link-preview tags in `index.html` (`og:image`, `canonical` and the JSON-LD block) point at `https://alon-pe.github.io/devtools/`; change them if you host it elsewhere.
 
 ---
 
@@ -516,4 +516,4 @@ Dev Toolkit is released under the [MIT License](LICENSE).
 
 ## Author
 
-Made by [Alon Peleg](https://github.com/AlonPeleg). If it saves you time, a ⭐ on the repository is appreciated.
+Made by [Alon Peleg](https://github.com/alon-pe). If it saves you time, a ⭐ on the repository is appreciated.
